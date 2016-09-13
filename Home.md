@@ -11,4 +11,4 @@ switch.  By mounting this device on a door / window, in reach of the activation 
 small sensor which directly connects to the 1-wire bus.  The 1-wire can simply pass through all sensors or
 be configured as a multi-drop to connect many sensors to the single wire which runs back to the photonAlarm.
 
-![test](http://dontphoto.zenfolio.com/img/s7/v168/p744615936-2.jpg)
+![breadboard sensor test](http://dontphoto.zenfolio.com/p346369685/e34f70f50)
