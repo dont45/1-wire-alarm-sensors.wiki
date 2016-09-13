@@ -12,3 +12,5 @@ small sensor which directly connects to the 1-wire bus.  The 1-wire can simply p
 be configured as a multi-drop to connect many sensors to the single wire which runs back to the photonAlarm.
 
 ![mexico test](https://goo.gl/bvYf8J)
+
+![testing](http://dontphoto.zenfolio.com/p489586577/e2c61f000)
