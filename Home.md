@@ -11,6 +11,7 @@ switch.  By mounting this device on a door / window, in reach of the activation 
 small sensor which directly connects to the 1-wire bus.  The 1-wire can simply pass through all sensors or
 be configured as a multi-drop to connect many sensors to the single wire which runs back to the photonAlarm.
 
-![breadboard sensor test](http://dontphoto.zenfolio.com/p346369685/e34f70f50)
+Sensor built on breadboard.  ds2406p and mmbd1n4148 mounted on breakout boards for breadboard.  Works great!
+No for the PCBway order!
 
-![](http://dontphoto.zenfolio.com/p346369685/e34f70f50)
+![parasatic ds2406](http://dontphoto.zenfolio.com/img/s2/v4/p888606544-2.jpg)
