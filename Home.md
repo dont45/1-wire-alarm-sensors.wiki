@@ -12,3 +12,5 @@ small sensor which directly connects to the 1-wire bus.  The 1-wire can simply p
 be configured as a multi-drop to connect many sensors to the single wire which runs back to the photonAlarm.
 
 ![breadboard sensor test](http://dontphoto.zenfolio.com/p346369685/e34f70f50)
+
+![](http://dontphoto.zenfolio.com/p346369685/e34f70f50)
