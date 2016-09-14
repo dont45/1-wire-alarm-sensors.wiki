@@ -15,7 +15,7 @@ through all sensors or be configured as a multi-drop to connect many sensors to 
 
 This is the PCB designed with Eagle Cad.  On it's way to PCBway for production.
 
-![PCB](http://dontphoto.zenfolio.com/img/s2/v1/p703981219-3.jpg)
+![](http://dontphoto.zenfolio.com/img/s2/v1/p703981219-2.jpg)
 
 Here is the sensor built on a breadboard to confirm proper operation before ordering the PCB.  The ds2406p and mmbd1n4148 are mounted on breakouts to provide breadboard support.  Works great!
 Now for the PCBway order!  They will be paneled 3 x 4 for 12 boards on each panel.  Five panel minimum order
