@@ -2,7 +2,7 @@
 
 ### A 1-wire magnetic reed-switch sensor powered from the 1-wire data line.
 
-![Sensor Schematic](http://dontphoto.zenfolio.com/img/s4/v67/p1072196589-3.jpg)
+![Sensor Schematic](http://dontphoto.zenfolio.com/img/s4/v67/p1072196589-2.jpg)
 
 I designed this parasatically powered sensor more than 20 years ago and has been used extensively as a
 door / window sensor.  The PCB is multi-function, but in it's simplest form it serves as a switch closure
