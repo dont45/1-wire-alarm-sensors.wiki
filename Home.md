@@ -8,11 +8,14 @@ sensor with no supplied power.  It just steals a little power from the 1-wire da
 capacitor charged.  The charge on this sensor lasts long enough to read the PIO port reliably.  The PCB
 includes both a header connector to connect the sensor, as well as SMD mounting pads for a magnetic reed
 switch.  By mounting this device on a door / window, in reach of the activation magnet, it provides a very
-small sensor which directly connects to the 1-wire bus.  The 1-wire can simply pass through all sensors or
-be configured as a multi-drop to connect many sensors to the single wire which runs back to the photonAlarm.
+small sensor which directly connects to the 1-wire bus and requires no power.  The 1-wire can simply pass 
+through all sensors or be configured as a multi-drop to connect many sensors to the single wire which runs back to the photonAlarm.
 
-Sensor built on breadboard.  ds2406p and mmbd1n4148 mounted on breakout boards for breadboard.  Works great!
-No for the PCBway order!
+Here is the sensor built on a breadboard to confirm proper operation before ordering the PCB.  The ds2406p and mmbd1n4148 are mounted on breakouts to provide breadboard support.  Works great!
+Now for the PCBway order!  They will be paneled 3 x 4 for 12 boards on each panel.  Five panel minimum order
+so I'll have 60 of these.  I comes with a panel stencil so hopefully building the boards will be a little
+easier than making the breakouts.  Wow, the mmdb1n4148 is tiny.  Very hard to get just the right amount of
+paste hand, but they came out good.  I'm using a QS-5100 reflow oven which makes working with SMD boards a
+lot easier.
 
-![parasatic ds2406](http://dontphoto.zenfolio.com/img/s2/v4/p888606544-2.jpg)
 ![](http://dontphoto.zenfolio.com/img/s2/v4/p888606544-3.jpg)
